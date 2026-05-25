@@ -1,0 +1,30 @@
+* { -webkit-tap-highlight-color: transparent; }
+body { 
+    font-family: 'Kanit', sans-serif; 
+    user-select: none; 
+    -webkit-user-select: none; 
+    -webkit-touch-callout: none; 
+    background-color: #0f172a; 
+    min-height: 100vh;
+}
+.hidden-section { display: none !important; }
+
+.bg-red-team { background: radial-gradient(circle at top, #fda4af, #e11d48); }
+.bg-blue-team { background: radial-gradient(circle at bottom, #93c5fd, #2563eb); }
+
+@keyframes pop { 0% { transform: scale(0.8); opacity: 0; } 80% { transform: scale(1.05); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+.anim-pop { animation: pop 0.4s ease-out forwards; }
+@keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 0 0px rgba(255, 255, 255, 0.4); } 50% { box-shadow: 0 0 0 15px rgba(255, 255, 255, 0); } }
+.anim-pulse-glow { animation: pulse-glow 1s infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.anim-float { animation: float 3s ease-in-out infinite; }
+
+.btn-3d { transition: transform 0.05s, filter 0.05s; border-bottom-width: 6px; }
+.btn-3d:active { transform: translateY(6px); border-bottom-width: 0px; margin-bottom: 6px; }
+.rotate-180-layout { transform: rotate(180deg); }
+.question-text { text-shadow: 2px 4px 10px rgba(0,0,0,0.3); }
+
+/* สไตล์เศษส่วนแบบตัวเลข */
+.frac-text { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; vertical-align: middle; line-height: 1; }
+.frac-text .num { border-bottom: 2px solid white; padding: 0 4px; margin-bottom: 2px; }
+.frac-text .den { padding: 0 4px; }
